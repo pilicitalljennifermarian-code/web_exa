@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LogiRoute</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+    <!-- ENCABEZADO -->
+
+    <div class="header">
+
+        <div class="logo">
+
+            🚚 LogiRoute
+
+        </div>
+
+
+        <div class="estadisticas">
+
+            Nodos:
+            <span id="nNodos">0</span>
+
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+
+            Conexiones:
+            <span id="nConexiones">0</span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- DASHBOARD -->
+
+    <div class="dashboard">
+
+
+
+        <!-- NODOS -->
+
+        <div class="card">
+
+            <h2>Nodos de Entrega</h2>
+
+
+            <input
+                    type="text"
+                    id="nodo"
+                    placeholder="Nombre del nodo">
+
+
+            <button onclick="agregarNodo()">
+
+                Agregar
+
+            </button>
+
+
+            <p id="mensajeNodo"></p>
+
+
+            <div
+                    id="listaNodos"
+                    class="lista">
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <!-- RED -->
+
+        <div class="card">
+
+
+            <h2>
+
+                Visualización de Red
+
+            </h2>
+
+
+
+            <!-- Aquí se dibujarán los nodos -->
+
+            <div class="red" id="red">
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <!-- BUSCAR RUTA -->
+
+
+        <div class="card">
+
+
+            <h2>
+
+                Calcular Mejor Ruta
+
+            </h2>
+
+
+
+            <select id="inicio">
+
+            </select>
+
+
+
+            <select id="fin">
+
+            </select>
+
+
+
+
+            <button onclick="buscarRuta()">
+
+                Buscar Ruta
+
+            </button>
+
+
+
+            <p id="mensajeRuta"></p>
+
+
+
+            <div id="resultado">
+
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- CONEXIONES -->
+
+
+    <div class="card">
+
+
+
+        <h2>
+
+            Registrar Conexión
+
+        </h2>
+
+
+
+        <select id="origen">
+
+        </select>
+
+
+
+
+        <select id="destino">
+
+        </select>
+
+
+
+
+        <input
+
+                type="number"
+
+                id="distancia"
+
+                placeholder="Distancia en Km">
+
+
+
+
+
+        <button onclick="agregarConexion()">
+
+            Registrar
+
+        </button>
+
+
+
+
+        <p id="mensajeConexion"></p>
+
+
+
+
+
+        <div
+
+                id="listaConexiones"
+
+                class="lista">
+
+        </div>
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
